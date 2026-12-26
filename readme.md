@@ -8,6 +8,8 @@ Place `djebel-sitemap` under `.ht_djebel/app/plugins/` in a site that loads non-
 
 There is nothing to set. The addresses come from the content plugins: Djebel Static Content gives its published pages, its collections and their posts, never a draft. The scheme and host are the site's own, from Djebel's `site_url` setting or the request.
 
+A comment at the top of the file says what made it, with a link to [djebel.com](https://djebel.com). The `app.plugin.sitemap.xml` filter can take it out.
+
 ## robots.txt
 
 With Djebel Robots on the site, `/robots.txt` gets the line that tells search engines where the sitemap is:
